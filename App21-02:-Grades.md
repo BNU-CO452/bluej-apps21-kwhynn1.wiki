@@ -88,7 +88,7 @@ The text file should be stored in the repository, and a link to that file added 
 <em>To be added by the student</em>
 
 [Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app212-grades/tests/test01.txt)     
-[Link to the Terminal Window Tests Stage 2]()
+[Link to the Terminal Window Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app212-grades/tests/test02.txt)
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
@@ -96,5 +96,5 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. A user interface could be added.
 2. It's time consuming to enter details manually. 
 3. Program can only work in BlueJ.
-4. Do Object declarations in the future. 
+4. Do better Object declarations in the future. 
 5. An error is included that prints an extra module on transcript. 
