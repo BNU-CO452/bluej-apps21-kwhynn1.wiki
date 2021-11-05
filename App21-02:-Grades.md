@@ -95,8 +95,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. A user interface could be added.
+2. It's time consuming to enter details manually. 
+3. Fewer methods to call in the future.
+4. Less Object declarations in the future. 
+5. Only add method that will be used by the user 
