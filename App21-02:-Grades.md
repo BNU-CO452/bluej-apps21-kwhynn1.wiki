@@ -87,7 +87,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app212-grades/tests/test01.txt)     
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Evaluation
