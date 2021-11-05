@@ -93,10 +93,8 @@ The text file should be stored in the repository, and a link to that file added 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
 1. A user interface could be added.
 2. It's time consuming to enter details manually. 
-3. Fewer methods to call in the future.
-4. Less Object declarations in the future. 
-5. Only add method that will be used by the user 
+3. Program can only work in BlueJ.
+4. Do Object declarations in the future. 
+5. An error is included that prints an extra module on transcript. 
