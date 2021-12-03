@@ -61,7 +61,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 #### Visual Paradigm
 
-![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/screenshots/uml.PNG)   
+![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/screenshots/UC.png)   
 ## Testing
 
 ### Black Box Testing (10 marks)
