@@ -66,11 +66,6 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ### UML: Class Diagram (10 marks)
 
 #### Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
-
-Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
-
-*The student must replace this UML diagram with their own class diagram!*
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/screenshots/uml.PNG)   
 ## Testing
