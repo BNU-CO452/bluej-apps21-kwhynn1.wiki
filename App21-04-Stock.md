@@ -84,9 +84,8 @@ You may want to use the **StockDemo** class to add more products to the stock to
 [Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/test/test7-11.txt)   
 
 ## Evaluation (10  Marks)
-*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 1. Try to remove "Your input is blank!" message
 2. Better printout messages
 3. Better variable declarations
 4. You can't cancel a choice
-5. Have less classes in the future.
+5. Allow user to cancel their choice.
