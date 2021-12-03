@@ -31,7 +31,7 @@ public class Program
     }
 }
 ~~~
-![Program Heading](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/menu.jpg) 
+![Program Heading](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/screenshots/print%20heading.PNG) 
   
 Most methods accessed by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 
