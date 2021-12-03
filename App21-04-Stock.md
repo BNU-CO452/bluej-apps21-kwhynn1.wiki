@@ -81,20 +81,18 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Print products | "print" | 10 Products printed |  10 Products were printed | |
+| 01 | Print products | "print" | 10 Products printed |  10 Products printed | |
 | 02 | Quit App | "quit" | Application ends | Application ended | |
-| 03 | Add Product | "add", new ID and name | Product added | Product was added to list | |
+| 03 | Add Product | "add", new ID and name | Product added | Product added | |
 | 04 | Add Product | "add", existing ID | Error Message | Error Message  | |
 | 05 | Remove Product | "remove", existing ID | Product Removed | Product Removed | |
 | 06 | Remove Product | "remove", non-existing ID | Error Message | Error Message | |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 | Stock increased by 4 | |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 | Stock decreased by 4  | |
-| 09 | Search Products | "search", name = "xxx" | Products that match "xxx" | No product matched  | |
+| 09 | Search Products | "search", name = "PS" | Products that match "PS" |  Products that match "PS"  | |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products | List of low stock products | |
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked | List of products re-stocked | |
-
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
+ 
 [Tests 1 to 6.txt](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/test/test1-7.txt)   
 [Tests 7 to 11.txt](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app214-stock/test/test8-11.txt)   
 
