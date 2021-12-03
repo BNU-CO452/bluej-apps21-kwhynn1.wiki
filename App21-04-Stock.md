@@ -54,8 +54,6 @@ You may want to use the **StockDemo** class to add more products to the stock to
 1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 
 ## Program Design
-### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
 ### UML: Class Diagram (10 marks)
 
