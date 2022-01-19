@@ -3,7 +3,7 @@
 
 ## Description (10 Marks)
 
-The game is adventured based text game. The player will be able to travel to 8 different locations. The player will be able to attack monsters and pick up health and powerups in the different locations. In order to win the game all the monsters must be destroyed in each location from 1 to 8 stages and in order to lose all the players health bar must drop from 100 to 0. The game is set in a school that is overrun with monsters.
+The game is adventured based text game. The player will be able to travel to 8 different locations. The player will be able to attack monsters and pick up health and powerups in the different locations. In order to win the game all the monsters must be destroyed and in order to lose all the players health bar must drop from 100 to 0. The game is set in a school that is overrun with monsters.
 
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
