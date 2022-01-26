@@ -30,7 +30,7 @@ Students can work in teams of 2 for this application.
 
 ### UML Class Diagram (20 marks for 10 classes)
 
-[Class Diagram] (https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/diagram.PNG)
+![Class Diagram] (https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/diagram.PNG)
 
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
 
