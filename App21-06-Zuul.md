@@ -45,9 +45,26 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | West from Entrance  | "go west" from Entrance | Enter Library |  | |
+| 02 | Take Sword | "y" | Damage increase |  | |     
+| 03 | Take Sword | "n" | Damage stays same |  | |       
+| 04 | East from Library  | "go east" from Library | Enter Entrance |  | | 
+| 05 | South from Entrance | "go south" from Entrance | Enter Reception |  | | 
+| 06 | Fight Zombie | "y" | Damage is done to Zombie and Zombie attacks Player |  | | 
+| 07 | Fight Zombie | "n" | Damage is done to Player and the fight is exited, Player is still in Reception |  | | 
+| 08 | East from Reception | "go east" from Reception | Enter Admin  |  | | 
+| 09 | West from Admin | "go west" from Admin| Enter Reception |  | |   
+| 10 | South from Reception | "go south" from Reception| Enter Hallway |  | |  
+| 11 | North from Reception | "go north" from Reception| Enter Entrance |  | | 
+| 12 | Take Candy | "y" | Health increase |  | | 
+| 13 | Take Candy | "n" | Health stays same |  | | 
+| 14 | Enemy Health = 0  | "y" from attack | Message prompt and player score increases |  | | 
+| 15 | Player Health = 0  | "y" from attack | Message prompt and game quits |  | | 
+| 16 | Help command | "help"| list of commands |  | | 
+| 17 | Map command | "map"| display a map of the game |  | | 
+| 18 | Player stats command | "stats"| display player information |  | | 
+| 19 | Player score = 15 | "y" from attack| Message prompt and game quits  |  | | 
+  
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
