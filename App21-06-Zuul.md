@@ -20,7 +20,7 @@ The game prototype must include the following new features:-
 Students can work in teams of 2 for this application.
 
 ## Zuul Locations (10 Marks)
-![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/1.png)
+![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/2.png)
 
 ## Software Design (20 Marks)
 
