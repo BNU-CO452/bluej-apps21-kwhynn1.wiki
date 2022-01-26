@@ -68,7 +68,7 @@ These walkthroughs should include*
 6. Using each command word
 7. Updating the player status and score
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+![Example Game](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/bj1.PNG)
 
 ## Programming Issues (20 marks for 10 issues)
 
