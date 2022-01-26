@@ -81,7 +81,20 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 
 ## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 5 issues and a total of 10 issues*
+
+Item won’t pick up
+Player keeps dying before health reaches zero
+Player keeps going wrong room when moving locations
+Health decreases more than it should
+Villains won’t take damage
+
+Having trouble linking the rooms
+Having trouble coding take command
+Having problems with local statements in GoCommand
+Having problems making variables not equal to null
+Having trouble with design attack command
+
+
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
