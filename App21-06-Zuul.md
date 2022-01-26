@@ -1,13 +1,10 @@
 # App21-06: Zuul Game - Console Application
-*[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
 
 The game is a adventured based text game. The player will be able to travel to 8 different locations. The player will be able to attack monsters and pick up health and weapons in the different locations. In order to win the game all the monsters must be destroyed and in order to lose all the players health bar must drop from 100 to 0. The game is set in a school that is overrun with monsters.
 
 ## User Requirements (10 Marks)
-*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
-
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
@@ -16,8 +13,6 @@ The game prototype must include the following new features:-
 3. A Map object that contains a set of at least 8 interconnected locations
 4. An increased set of recognised commands (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
-
-Students can work in teams of 2 for this application.
 
 ## Zuul Locations (10 Marks)
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/2.png)
@@ -30,11 +25,11 @@ Students can work in teams of 2 for this application.
 
 ### UML Class Diagram (20 marks for 10 classes)
 
-![Class Diagram] (https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/diagram.PNG)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/diagram.PNG)
 
 ![Basic Design](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/bj.PNG)
 
-*The student should include a more detailed Class Diagram *
+
 
 ## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
