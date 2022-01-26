@@ -15,7 +15,7 @@ The game prototype must include the following new features:-
 4. An increased set of recognised commands (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
 
-## Zuul Locations 
+## Map Locations 
 
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/2.png)
 
@@ -85,12 +85,11 @@ These walkthroughs should include*
 10. Having trouble with design attack command
 
 
-
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
 
-1.
-2.
-3.
-4.
-5.
+1. Separate the Take and Attack commands from the Go Class in the future.
+2. Have a set amount of time the enemies can spawn
+3. Have a set amount of time the item will spawn
+4. Expand the map to include more locations
+5. Include more commands
