@@ -1,10 +1,11 @@
 # App21-06: Zuul Game - Console Application
 
-## Description (10 Marks)
+## Description 
 
 The game is a adventured based text game. The player will be able to travel to 8 different locations. The player will be able to attack monsters and pick up health and weapons in the different locations. In order to win the game all the monsters must be destroyed and in order to lose all the players health bar must drop from 100 to 0. The game is set in a school that is overrun with monsters.
 
-## User Requirements (10 Marks)
+## User Requirements 
+
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
@@ -14,25 +15,24 @@ The game prototype must include the following new features:-
 4. An increased set of recognised commands (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
 
-## Zuul Locations (10 Marks)
+## Zuul Locations 
+
 ![Zuul Starting Locations](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/2.png)
 
-## Software Design (20 Marks)
+## Software Design 
 
-### UML Use Case Diagram (20 Marks for 10 use cases)
+### UML Use Case Diagram 
 
 ![Use Case Diagram](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/ucd.jpg)  
 
-### UML Class Diagram (20 marks for 10 classes)
+### UML Class Diagram 
 
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/diagram.PNG)
 
 ![Basic Design](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/bj.PNG)
 
-
-
 ## Black Box Testing (20 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | West from Entrance  | "go west" from Entrance | Enter Library |  | |
@@ -70,7 +70,7 @@ These walkthroughs should include*
    
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/bj1.PNG)
 
-## Programming Issues (20 marks for 10 issues)
+## Programming Issues 
 
 1. Item won’t pick up
 2. Player keeps dying before health reaches zero
