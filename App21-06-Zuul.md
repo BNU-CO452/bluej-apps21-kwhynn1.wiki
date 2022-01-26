@@ -91,8 +91,8 @@ These walkthroughs should include*
 6. Having trouble linking the rooms
 7. Having trouble coding take command
 8. Having problems with local statements in GoCommand
-.9 Having problems making variables not equal to null
-.10 Having trouble with design attack command
+9. Having problems making variables not equal to null
+10. Having trouble with design attack command
 
 
 
