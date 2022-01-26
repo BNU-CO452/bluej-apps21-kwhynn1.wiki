@@ -82,17 +82,17 @@ These walkthroughs should include*
 
 ## Programming Issues (20 marks for 10 issues)
 
-Item won’t pick up
-Player keeps dying before health reaches zero
-Player keeps going wrong room when moving locations
-Health decreases more than it should
-Villains won’t take damage
+1. Item won’t pick up
+2. Player keeps dying before health reaches zero
+3. Player keeps going wrong room when moving locations
+4. Health decreases more than it should
+5. Villains won’t take damage
 
-Having trouble linking the rooms
-Having trouble coding take command
-Having problems with local statements in GoCommand
-Having problems making variables not equal to null
-Having trouble with design attack command
+6. Having trouble linking the rooms
+7. Having trouble coding take command
+8. Having problems with local statements in GoCommand
+.9 Having problems making variables not equal to null
+.10 Having trouble with design attack command
 
 
 
