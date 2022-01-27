@@ -59,14 +59,6 @@ The game prototype must include the following new features:-
 ## Game Walkthroughs (Testing 40% of total)
 
 https://drive.google.com/file/d/1SobTP1qXKazcy7aqeYG374Lsa42buj7w/view?usp=drivesdk
-
-1. Going into each of the rooms
-2. Winning the game
-3. Loosing the game
-4. Picking up each item
-5. Using each item
-6. Using each command word
-7. Updating the player status and score
    
 ![Example Game](https://github.com/BNU-CO452/bluej-apps21-kwhynn1/blob/master/app216-zuul/Diagrams/bj1.PNG)
 
