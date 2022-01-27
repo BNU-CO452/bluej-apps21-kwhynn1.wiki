@@ -58,8 +58,7 @@ The game prototype must include the following new features:-
   
 ## Game Walkthroughs (Testing 40% of total)
 
-*To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
-These walkthroughs should include*
+https://drive.google.com/file/d/1SobTP1qXKazcy7aqeYG374Lsa42buj7w/view?usp=drivesdk
 
 1. Going into each of the rooms
 2. Winning the game
