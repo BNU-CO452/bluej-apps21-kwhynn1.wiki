@@ -54,6 +54,7 @@ The game prototype must include the following new features:-
 | 17 | Map command | "map"| display a map of the game | displayed a map of the game | | 
 | 18 | Player stats command | "stats"| display player information | displayed player information | | 
 | 19 | Player score = 15 | "y" from attack| Message prompt and game quits  | Message prompt and game close| | 
+| 20 | Enter wrong command | "run" | Message prompt saying invalid command   |  Message prompt saying invalid command | | 
   
 ## Game Walkthroughs (Testing 40% of total)
 
