@@ -36,24 +36,24 @@ The game prototype must include the following new features:-
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | West from Entrance  | "go west" from Entrance | Enter Library | Enters Library | |
-| 02 | Take Sword | "y" | Damage increase |  Damage increased by 15 using Sword | |     
-| 03 | Take Sword | "n" | Damage stays same | Damage stays same | |       
+| 02 | Take Sword | "y" | Damage increase |  Damage was increased by 15 using Sword | |     
+| 03 | Take Sword | "n" | Damage stays same | Damage stayed the same | |       
 | 04 | East from Library  | "go east" from Library | Enter Entrance | Enters Entrance | | 
 | 05 | South from Entrance | "go south" from Entrance | Enter Reception | Enters Reception  | | 
-| 06 | Fight Zombie | "y" | Damage is done to Zombie and Zombie attacks Player | Damage is done to Zombie and Zombie attacks Player | | 
-| 07 | Fight Zombie | "n" | Damage is done to Player and the fight is exited, Player is still in Reception |  Damage is done to Player and the fight is exited, Player is still in Reception  | | 
+| 06 | Fight Zombie | "y" | Damage is done to Zombie and Zombie attacks Player | Damage is done to Zombie and Zombie attacked Player | | 
+| 07 | Fight Zombie | "n" | Damage is done to Player and the fight is exited, Player is still in Reception |  Damage is done to Player and the fight is stopped, Player is still in Reception  | | 
 | 08 | East from Reception | "go east" from Reception | Enter Admin  | Enters Admin | | 
 | 09 | West from Admin | "go west" from Admin| Enter Reception |  Enters Reception | |   
 | 10 | South from Reception | "go south" from Reception| Enter Hallway | Enters Hallway | |  
 | 11 | North from Reception | "go north" from Reception| Enter Entrance |  Enters Entrance | | 
-| 12 | Take Candy | "y" | Health increase | Health increases | | 
-| 13 | Take Candy | "n" | Health stays same | Health stays same | | 
-| 14 | Enemy Health = 0  | "y" from attack | Message prompt and player score increases |  Message prompt and player score increases | | 
-| 15 | Player Health = 0  | "y" from attack | Message prompt and game quits | Message prompt and game quits | | 
+| 12 | Take Candy | "y" | Health increase | Health increased | | 
+| 13 | Take Candy | "n" | Health stays same | Health stayed same | | 
+| 14 | Enemy Health = 0  | "y" from attack | Message prompt and player score increases |  Message prompt and player score increased | | 
+| 15 | Player Health = 0  | "y" from attack | Message prompt and game quits | Message prompt and game stopped | | 
 | 16 | Help command | "help"| list of commands |  list of commands| | 
-| 17 | Map command | "map"| display a map of the game | display a map of the game | | 
-| 18 | Player stats command | "stats"| display player information | display player information | | 
-| 19 | Player score = 15 | "y" from attack| Message prompt and game quits  | Message prompt and game quits | | 
+| 17 | Map command | "map"| display a map of the game | displayed a map of the game | | 
+| 18 | Player stats command | "stats"| display player information | displayed player information | | 
+| 19 | Player score = 15 | "y" from attack| Message prompt and game quits  | Message prompt and game close| | 
   
 ## Game Walkthroughs (Testing 40% of total)
 
