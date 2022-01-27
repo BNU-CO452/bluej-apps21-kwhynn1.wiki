@@ -78,7 +78,6 @@ https://drive.google.com/file/d/1SobTP1qXKazcy7aqeYG374Lsa42buj7w/view?usp=drive
 
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
 
 1. Separate the Take and Attack commands from the Go Class in the future.
 2. Have a set amount of time the enemies can spawn
